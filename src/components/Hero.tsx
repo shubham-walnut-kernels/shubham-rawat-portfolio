@@ -8,17 +8,17 @@ const skillColumns = [
   {
     title: 'Analyzing',
     icon: BarChart3,
-    items: ['Statistical Analysis', 'Machine Learning', 'Data Mining', 'Predictive Modeling'],
+    items: ['Statistical Analysis', 'Quantitative Research', 'Alpha Modeling', 'Predictive Modeling'],
   },
   {
     title: 'Developing',
     icon: Code,
-    items: ['Python', 'SQL', 'Data Pipelines', 'ETL Processes'],
+    items: ['Python & SQL', 'Machine Learning', 'Feature Engineering', 'ETL Pipelines'],
   },
   {
     title: 'Communicating',
     icon: Presentation,
-    items: ['Data handling', 'Business Thinking', 'Dashboard Design', 'Data Storytelling'],
+    items: ['Power BI & Tableau', 'Model Explainability', 'KPI Dashboards', 'Data Storytelling'],
   },
 ];
 
@@ -35,7 +35,7 @@ const Hero = ({ profileImage }: HeroProps) => {
             <div className="w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-4 border-burgundy">
               <img
                 src={profileImage}
-                alt="Shubham Rawat - Data Analyst"
+                alt="Shubham Rawat - Research Consultant and Data Analyst"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -45,10 +45,7 @@ const Hero = ({ profileImage }: HeroProps) => {
         {/* Bio Text */}
         <div className="text-center max-w-3xl mx-auto mb-12">
           <p className="text-muted-foreground leading-relaxed">
-            I'm a data analyst based in New Delhi, India, passionate about transforming complex data 
-            into actionable business insights. With expertise in statistical analysis, machine learning, 
-            and data visualization, I help organizations make data-driven decisions that drive growth 
-            and efficiency.
+            I'm a Research Consultant at WorldQuant and Data Analyst based in New Delhi, India. I combine a strong statistics background with quantitative research, predictive modeling, and KPI-driven analytics to turn complex datasets into reliable business insights. I'm currently pursuing an MCA in Computer Science at IGNOU.
           </p>
         </div>
 

@@ -3,7 +3,9 @@ import { Menu, X, Mail, Phone, Linkedin, Github } from 'lucide-react';
 
 const navItems = [
   { label: 'About', href: '#about' },
+  { label: 'Skills', href: '#skills' },
   { label: 'Projects', href: '#projects' },
+  { label: 'Contact', href: '#contact' },
 ];
 
 const socialLinks = [
@@ -21,7 +23,7 @@ const Header = () => {
       <div className="container-wide py-8 text-center">
         {/* Name & Title */}
         <h1 className="text-4xl md:text-5xl font-bold mb-2">Shubham Rawat</h1>
-        <p className="text-xl md:text-2xl font-light opacity-90 mb-6">Data Analyst</p>
+        <p className="text-xl md:text-2xl font-light opacity-90 mb-6">Research Consultant at WorldQuant | Data Analyst</p>
         
         {/* Social Icons */}
         <div className="flex justify-center gap-3 mb-6">

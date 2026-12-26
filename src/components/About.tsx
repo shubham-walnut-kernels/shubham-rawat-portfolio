@@ -2,25 +2,41 @@ import { GraduationCap, Calendar, Gamepad2, Brain, Heart } from 'lucide-react';
 
 const education = [
   {
-    degree: 'Data Analyst Internship',
-    institution: 'Softogrid Solution Private Limited, Noida',
-    year: 'Sept 2025- Present',
+    degree: 'Research Consultant',
+    institution: 'WorldQuant',
+    year: 'Sep 2026 - Present',
   },
   {
-    degree: 'B.Sc. in Statistics, Mathematics & Physics',
+    degree: 'Conditional Consultant',
+    institution: 'WorldQuant',
+    year: 'Aug 2026',
+  },
+  {
+    degree: 'Financial Research Analyst',
+    institution: 'Edify Equity',
+    year: 'Apr 2026 - May 2026',
+  },
+  {
+    degree: 'Data Analyst',
+    institution: 'Softogrid Solutions Private Limited, Noida',
+    year: 'Nov 2025 - Apr 2026',
+  },
+  {
+    degree: 'Master of Computer Applications (MCA), Computer Science - Pursuing',
+    institution: 'Indira Gandhi National Open University (IGNOU)',
+    year: 'Jul 2026 - Jun 2028 (expected)',
+  },
+  {
+    degree: 'B.Sc. in Statistics',
     institution: 'Shri Guru Ram Rai University, Dehradun',
-    year: '2021-2024',
+    year: 'Oct 2021 - Jun 2024',
   },
-  {
-    degree: '12th Grade',
-    institution: 'Delhi Kannada School, Delhi',
-    year: '2020-2021',
-  },
-  {
-    degree: '10th Grade',
-    institution: "St. Crispin's Sr. Sec. School, Gurugram",
-    year: '2018-2019',
-  },
+];
+
+const achievements = [
+  { title: 'Consultant Training Completion Certificate', date: 'Sep 2026', issuer: 'WorldQuant' },
+  { title: 'Quantitative Finance Starter Level Certificate', date: 'Jul 2026', issuer: 'WorldQuant BRAIN' },
+  { title: 'Gold Level in the WorldQuant Challenge', date: 'May 2026', issuer: 'WorldQuant BRAIN' },
 ];
 
 const interests = [
@@ -41,26 +57,53 @@ const About = () => {
           {/* Bio */}
           <div className="lg:col-span-2 space-y-5">
             <p className="text-lg text-muted-foreground leading-relaxed">
-              I'm a data professional with an analytical mindset and a strong foundation in statistics and applied machine learning. My expertise spans regression, classification, and time-series modeling, allowing me to tackle diverse business challenges.
+              I'm a Research Consultant at WorldQuant and a data analyst with a strong foundation in statistics, applied machine learning, and quantitative research. I focus on the full analytics lifecycle, from data extraction and exploration to statistical validation, predictive modeling, and visualization.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Proficient in Python, SQL, Excel, Tableau, and Power BI, I build end-to-end data solutions—from ETL pipelines and API integrations to model development and interpretation using techniques like SHAP analysis.
+              I use Python, SQL, Excel, Power BI, and Tableau to build interpretable data solutions, combining rigorous statistical testing with forecasting, risk classification, and decision-ready KPI dashboards.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              I'm eager to apply my skills to real-world data challenges, turning complex datasets into actionable insights that drive business decisions.
+              I am pursuing a Master of Computer Applications in Computer Science at IGNOU, with coursework in algorithms, AI, machine learning, data warehousing, and Python programming.
             </p>
 
-            {/* Internship Experience */}
+            {/* Professional Experience */}
+            <div className="pt-4 space-y-4">
+              <h3 className="text-lg font-semibold text-foreground mb-3">Professional Experience</h3>
+              <div>
+                <h4 className="font-medium text-foreground">WorldQuant | Research Consultant</h4>
+                <p className="text-muted-foreground leading-relaxed mt-1">
+                  Research and evaluate quantitative alpha ideas on WorldQuant BRAIN using systematic simulation and data-driven analysis. Progressed from Conditional Consultant to Research Consultant and completed foundational consultant training.
+                </p>
+                <p className="text-muted-foreground leading-relaxed mt-2">
+                  Experimented with 3,000+ alpha simulations in a day, using the results to refine research ideas.
+                </p>
+              </div>
+              <div>
+                <h4 className="font-medium text-foreground">Edify Equity | Financial Research Analyst</h4>
+                <p className="text-sm text-muted-foreground mt-1">Apr 2026 - May 2026</p>
+              </div>
+              <div>
+                <h4 className="font-medium text-foreground">Softogrid Solutions Private Limited | Data Analyst</h4>
+                <p className="text-muted-foreground leading-relaxed mt-1">
+                  Developed an end-to-end retail sales forecasting pipeline using over 1 million records. Applied feature engineering, time-series validation, XGBoost, LightGBM, Optuna, and SHAP to identify demand drivers and support operational planning; the forecasting model achieved R² ≈ 0.955.
+                </p>
+              </div>
+            </div>
+
+            {/* Certifications and Achievements */}
             <div className="pt-4">
-              <h3 className="text-lg font-semibold text-foreground mb-3">
-                Internship Experience
-              </h3>
-              <p className="text-muted-foreground leading-relaxed">
-                During my Data Analyst internship at Softogrid Solution Private Limited, I worked on a real-world retail sales forecasting problem as part of an end-to-end analytics project. I analyzed store-level sales data to identify trends, seasonality, and promotional impact, supporting business decisions related to inventory planning and demand forecasting.
-              </p>
-              <p className="text-muted-foreground leading-relaxed mt-3">
-                I built regression-based machine learning models using XGBoost, optimized model performance through Optuna-driven hyperparameter tuning, and applied SHAP analysis to interpret key drivers such as promotions, store type, and time-based patterns. The final solution translated model outputs into actionable insights for improving promotional strategy and operational efficiency.
-              </p>
+              <h3 className="text-lg font-semibold text-foreground mb-3">Certifications &amp; Achievements</h3>
+              <ul className="space-y-3">
+                {achievements.map((achievement) => (
+                  <li key={achievement.title} className="flex items-start gap-3">
+                    <span className="w-2 h-2 mt-2 rounded-full shrink-0 bg-primary" />
+                    <div>
+                      <p className="font-medium text-foreground">{achievement.title}</p>
+                      <p className="text-sm text-muted-foreground">{achievement.issuer} · {achievement.date}</p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
             </div>
 
             {/* Languages & Interests */}
@@ -69,7 +112,7 @@ const About = () => {
                 <span className="text-sm text-muted-foreground">Languages:</span>
                 <span className="ml-2 text-foreground font-medium">English, Hindi</span>
               </div>
-              <div className="flex items-center gap-3">
+              <div className="flex flex-wrap items-center gap-3">
                 <span className="text-sm text-muted-foreground">Interests:</span>
                 {interests.map((interest) => (
                   <span

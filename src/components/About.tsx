@@ -7,6 +7,11 @@ const education = [
     year: 'Sep 2026 - Present',
   },
   {
+    degree: 'Master of Computer Applications (MCA), Computer Science - Pursuing',
+    institution: 'Indira Gandhi National Open University (IGNOU)',
+    year: 'Jul 2026 - Present',
+  },  
+  {
     degree: 'Conditional Consultant',
     institution: 'WorldQuant',
     year: 'Aug 2026',
@@ -20,11 +25,6 @@ const education = [
     degree: 'Data Analyst',
     institution: 'Softogrid Solutions Private Limited, Noida',
     year: 'Nov 2025 - Apr 2026',
-  },
-  {
-    degree: 'Master of Computer Applications (MCA), Computer Science - Pursuing',
-    institution: 'Indira Gandhi National Open University (IGNOU)',
-    year: 'Jul 2026 - Jun 2028 (expected)',
   },
   {
     degree: 'B.Sc. in Statistics',

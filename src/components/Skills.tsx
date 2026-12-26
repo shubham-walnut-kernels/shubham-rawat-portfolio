@@ -3,7 +3,7 @@ import {
   BarChart3, 
   BrainCircuit, 
   LineChart,
-  Workflow,
+  TrendingUp,
   PieChart
 } from 'lucide-react';
 
@@ -11,8 +11,8 @@ const skills = [
   {
     icon: Database,
     title: 'Data Management',
-    description: 'Expert in data cleaning, wrangling, and preprocessing using Pandas, NumPy, and SQL. Handle missing values, outliers, and complex transformations.',
-    tags: ['Pandas', 'NumPy', 'PostgreSQL', 'ETL'],
+    description: 'Prepare reliable datasets through SQL extraction, data cleaning, outlier treatment, feature engineering, and reusable ETL workflows.',
+    tags: ['Python', 'Pandas', 'NumPy', 'SQL', 'PostgreSQL', 'ETL'],
   },
   {
     icon: BarChart3,
@@ -24,25 +24,25 @@ const skills = [
     icon: BrainCircuit,
     title: 'Machine Learning',
     description: 'Build predictive models for regression, classification, and forecasting. Expertise in handling imbalanced data and model optimization.',
-    tags: ['Scikit-learn', 'XGBoost', 'LightGBM', 'Optuna'],
+    tags: ['Scikit-learn', 'XGBoost', 'LightGBM', 'Random Forest', 'EBM', 'Optuna'],
   },
   {
     icon: LineChart,
     title: 'Statistical Analysis',
     description: 'Apply hypothesis testing, ANOVA, correlation analysis, and A/B testing. Validate models using ADF, VIF, and reliability diagnostics.',
-    tags: ['Hypothesis Testing', 'SHAP', 'A/B Testing'],
+    tags: ['Hypothesis Testing', 'ANOVA', 'A/B Testing', 'ADF', 'VIF', 'SHAP'],
   },
   {
     icon: PieChart,
     title: 'Data Visualization',
     description: 'Create compelling dashboards in Power BI and Tableau. Design clear visualizations using Matplotlib and Seaborn for data storytelling.',
-    tags: ['Power BI', 'Tableau', 'Matplotlib', 'Seaborn'],
+    tags: ['Power BI', 'Tableau', 'Excel', 'Matplotlib', 'Seaborn'],
   },
   {
-    icon: Workflow,
-    title: 'Automation & Pipelines',
-    description: 'Build reusable ETL pipelines and automate data workflows. Experience with APIs, FastAPI endpoints, and version control.',
-    tags: ['Python', 'APIs', 'FastAPI', 'GitHub'],
+    icon: TrendingUp,
+    title: 'Quantitative Research',
+    description: 'Formulate, simulate, evaluate, and refine systematic alpha ideas on WorldQuant BRAIN, drawing on quantitative finance fundamentals and statistical reasoning.',
+    tags: ['WorldQuant BRAIN', 'Alpha Research', 'Quantitative Finance', 'Model Validation', 'Git'],
   },
 ];
 
@@ -50,9 +50,9 @@ const Skills = () => {
   return (
     <section id="skills" className="py-20">
       <div className="container-wide">
-        <h2 className="section-title">What I Do</h2>
+        <h2 className="section-title">Skills &amp; Expertise</h2>
         <p className="text-lg text-muted-foreground mt-4 mb-10 max-w-2xl">
-          I combine statistical rigor with practical engineering to deliver end-to-end data solutions.
+          Statistical rigor, machine learning, quantitative research, and practical business analytics.
         </p>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

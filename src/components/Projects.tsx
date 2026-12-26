@@ -20,24 +20,27 @@ const previewVideos = [
 const projects = [
   {
     title: 'Retail Sales Forecasting for Rossmann',
+    date: 'Nov 2025 - Dec 2025',
     description:
-      'Built a complete end-to-end pipeline for retail sales forecasting, leveraging XGBoost for high accuracy, Optuna for hyperparameter optimization, and SHAP for transparent model explainability and business insights.',
+      'Built an end-to-end retail forecasting pipeline on 1M+ records using time-series validation and SHAP explainability. Achieved R² ≈ 0.955, identifying promotions, store type, and seasonal demand drivers.',
     techStack: ['Python', 'Scikit-learn', 'XGBoost', 'Optuna', 'SHAP', 'LightGBM', 'BricksAI', 'Time Series Split'],
     liveUrl: 'https://shubham-walnut-kernels.github.io/Retail_Sales_Regression/',
     imagePosition: 'left' as const,
   },
   {
     title: 'Credit Card Default Prediction',
+    date: 'Jan 2026 - Feb 2026',
     description:
-      'Built a production-style risk classification pipeline for predicting credit card defaults using repayment history and credit utilization signals. Identified early-warning risk patterns from partial payments, non-payments, and high utilization segments.',
-    techStack: ['Python', 'Classification', 'Scikit-learn', 'Machine Learning', 'ROC-AUC', 'Data labelling'],
+      'Built an explainable credit-risk pipeline on ~29K records with a 22% default-class imbalance. Compared Logistic Regression, LightGBM, and Explainable Boosting Machine, using ROC-AUC, PR-AUC, and threshold optimization to improve risk segmentation.',
+    techStack: ['Python', 'Logistic Regression', 'LightGBM', 'EBM', 'ROC-AUC', 'PR-AUC', 'Threshold Tuning'],
     liveUrl: 'https://shubham-walnut-kernels.github.io/credit-default-prediction/',
     imagePosition: 'right' as const,
   },
   {
-    title: 'Google Play Store App Analysis',
+    title: 'Google Play Store App Review Analysis',
+    date: 'Sep 2025 - Oct 2025',
     description:
-      'Analyzed large-scale app data to understand pricing strategies and user behavior. Suggested to prioritize free, everyone-rated apps in top install categories and launch affordable premium tiers and niche 17+ age apps.',
+      'Analyzed 10,841 apps across installs, ratings, reviews, pricing, and categories. Developed an interactive dashboard to support market segmentation, user acquisition, and pricing decisions.',
     techStack: ['Python', 'EDA', 'Power BI', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'KPI', 'Scikit-learn'],
     liveUrl: 'https://shubham-walnut-kernels.github.io/Play-Store-App-Review-Analysis/',
     imagePosition: 'left' as const,
@@ -95,9 +98,10 @@ const Projects = () => {
 
               {/* Content */}
               <div className="w-full md:w-3/5">
-                <h3 className="text-xl font-semibold text-foreground mb-3">
+                <h3 className="text-xl font-semibold text-foreground mb-1">
                   {project.title}
                 </h3>
+                <p className="text-xs font-medium text-primary mb-3">{project.date}</p>
                 <p className="text-muted-foreground mb-4 leading-relaxed">
                   {project.description}
                 </p>
